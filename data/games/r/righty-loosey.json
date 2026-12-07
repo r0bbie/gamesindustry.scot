@@ -1,0 +1,28 @@
+{
+  "id": "righty-loosey",
+  "title": "Righty Loosey: Screw Puzzle",
+  "slug": "righty-loosey",
+  "status": "released",
+  "release_date": "2026",
+  "short_description": "Take things apart screw by screw, in the right order, with real physics.",
+  "description": "A screw puzzle with real physics: take the screws out in the right order, sort them into the toolboxes of their colour, and strip down made-up versions of everyday objects. Panels swing and jam, tilting the phone slides loose plates, and plates can be swiped aside to reach a screw behind. Tools are earned, never bought.\n\nFree to try for the first five levels, then one payment unlocks the full game. No ads, no coins, no subscriptions, and it plays fully offline.",
+  "companies": {
+    "developer": [
+      "faol-ban-software"
+    ],
+    "publishers": [
+      "faol-ban-software"
+    ]
+  },
+  "genres": [
+    "puzzle",
+    "casual"
+  ],
+  "platforms": [
+    "android"
+  ],
+  "stores": {
+    "website": "https://faolbansoftware.com",
+    "play_store": "com.faolbansoftware.rightyloosey"
+  }
+}

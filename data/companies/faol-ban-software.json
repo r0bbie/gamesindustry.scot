@@ -1,0 +1,38 @@
+{
+  "id": "faol-ban-software",
+  "name": "Faol Bàn Software",
+  "slug": "faol-ban-software",
+  "categories": [
+    "developer",
+    "publisher"
+  ],
+  "status": "active",
+  "founded": 2026,
+  "location": "Strathdon",
+  "region": "aberdeen-grampian",
+  "website": "https://faolbansoftware.com",
+  "icon": "/images/companies/faol-ban-software/icon.png",
+  "logo": null,
+  "highlighted": false,
+  "company_size": "2-10",
+  "employee_count": 2,
+  "short_description": "Pay-once phone games from rural Aberdeenshire: free to try, no ads, fully offline.",
+  "about": "Faol Bàn Software (\"white wolf\" in Gaelic) is a two-person studio in Strathdon, Aberdeenshire, making sports management, sports and puzzle games for phones. Every game is free to try and unlocked with a single payment: no ads, coins, loot boxes or subscriptions, and everything works offline. Bug fixes always go out to everyone, and new features added after launch are always optional, so the game you bought stays the game you bought.\n\nOur games include Dugout Days (football management), Highside (motorbike racing team management), Off the Brakes (downhill mountain bike team management), Righty Loosey (a physics screw puzzle), Screwback (snooker), Pin Sharp (darts) and Swing Season (golf). We also make Roadbook Scotland, a navigation app for organised motorbike events.",
+  "contact_email": "hello@faolbansoftware.com",
+  "links": {
+    "twitter": "https://x.com/faolbansoftware",
+    "instagram": "https://www.instagram.com/faolbansoftware",
+    "facebook": "https://www.facebook.com/faolbansoftware"
+  },
+  "legal_entities": [
+    {
+      "uk_registered_name": "FAOL BÀN SOFTWARE LTD",
+      "companies_house_number": "SC909901"
+    }
+  ],
+  "use_tooling": [],
+  "employee_stats": {},
+  "key_people": [],
+  "awards": [],
+  "news": []
+}

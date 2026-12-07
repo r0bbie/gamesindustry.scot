@@ -1,0 +1,29 @@
+{
+  "id": "off-the-brakes",
+  "title": "Off the Brakes: Downhill MTB",
+  "slug": "off-the-brakes",
+  "status": "released",
+  "release_date": "2026",
+  "short_description": "Run a downhill MTB race team: set up the bikes, walk the track, make the calls.",
+  "description": "Run a downhill mountain bike race team: riders, a mechanic, sponsors and the bank. Set the bikes up (tyres, pressures, suspension, gearing), walk the track, then make the calls section by section down the hill in practice, seeding and finals, while the weather turns and the track ruts up.\n\nFree to try for the first race weekend, then one payment unlocks the full game. No ads, no coins, no subscriptions, and it plays fully offline.",
+  "companies": {
+    "developer": [
+      "faol-ban-software"
+    ],
+    "publishers": [
+      "faol-ban-software"
+    ]
+  },
+  "genres": [
+    "sports",
+    "racing",
+    "management"
+  ],
+  "platforms": [
+    "android"
+  ],
+  "stores": {
+    "website": "https://faolbansoftware.com",
+    "play_store": "com.faolbansoftware.offthebrakes"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "screwback",
+  "title": "Screwback: Snooker Tactics",
+  "slug": "screwback",
+  "status": "released",
+  "release_date": "2026",
+  "short_description": "Call the shot instead of cueing it: snooker played as tactics.",
+  "description": "Snooker played as tactics: pick the ball, choose pot or safety, and say where the cue ball should finish. Real ball physics and your cue arm decide how it goes, and a Pro tip shows the shot a pro would play, why, and the odds.\n\nFree to try for three frames of six reds, then one payment unlocks the full game. No ads, no coins, no subscriptions, and it plays fully offline.",
+  "companies": {
+    "developer": [
+      "faol-ban-software"
+    ],
+    "publishers": [
+      "faol-ban-software"
+    ]
+  },
+  "genres": [
+    "sports",
+    "strategy"
+  ],
+  "platforms": [
+    "android"
+  ],
+  "stores": {
+    "website": "https://faolbansoftware.com",
+    "play_store": "com.faolbansoftware.screwback"
+  }
+}

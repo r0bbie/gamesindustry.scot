@@ -1,0 +1,29 @@
+{
+  "id": "dugout-days",
+  "title": "Dugout Days",
+  "slug": "dugout-days",
+  "status": "released",
+  "release_date": "2026",
+  "short_description": "Football (soccer) management: pick the team, set the tactics, win the league.",
+  "description": "Pick a club and run it: the squad, training, transfers, tactics and live match days, through league seasons, cups and internationals. Every name in the game is made up, and you can edit the whole world inside the game: clubs, colours, grounds, players, managers and competitions.\n\nFree to try for the first three league matches, then one payment unlocks the full game. No ads, no coins, no subscriptions, and it plays fully offline.",
+  "companies": {
+    "developer": [
+      "faol-ban-software"
+    ],
+    "publishers": [
+      "faol-ban-software"
+    ]
+  },
+  "genres": [
+    "sports",
+    "management",
+    "simulation"
+  ],
+  "platforms": [
+    "android"
+  ],
+  "stores": {
+    "website": "https://faolbansoftware.com",
+    "play_store": "com.faolbansoftware.dugoutdays"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "swing-season",
+  "title": "Swing Season: Golf",
+  "slug": "swing-season",
+  "status": "released",
+  "release_date": "2026",
+  "short_description": "Three-tap golf on twenty made-up courses, with a caddie and tournaments.",
+  "description": "A three-tap swing on twenty made-up courses, with a caddie, matchplay, strokeplay and four-round tournaments.\n\nFree to try for one round of the first five holes, then one payment unlocks the full game. No ads, no coins, no subscriptions, and it plays fully offline.",
+  "companies": {
+    "developer": [
+      "faol-ban-software"
+    ],
+    "publishers": [
+      "faol-ban-software"
+    ]
+  },
+  "genres": [
+    "sports",
+    "casual"
+  ],
+  "platforms": [
+    "android"
+  ],
+  "stores": {
+    "website": "https://faolbansoftware.com",
+    "play_store": "com.faolbansoftware.swingseason"
+  }
+}
